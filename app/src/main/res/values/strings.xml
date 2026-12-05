@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PlainHome</string>
+
+    <string name="settings_label">Settings</string>
+    <string name="search_hint">Search apps</string>
+    <string name="clear_search">Clear</string>
+    <string name="empty_apps">No apps found</string>
+    <string name="loading_apps">Loading apps…</string>
+    <string name="app_unavailable">That app is no longer available.</string>
+
+    <string name="confirm_instagram_title">Open Instagram?</string>
+    <string name="confirm_go_back">Go back</string>
+    <string name="confirm_open_instagram">Open Instagram</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_back">Back</string>
+    <string name="theme_heading">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">Follow System</string>
+    <string name="pause_heading">Pause before Instagram</string>
+    <string name="pause_switch_label">Show confirmation pause before opening Instagram</string>
+    <string name="pause_scope_note">This pause applies when opening Instagram from PlainHome. Notifications, links, and other opening routes are not intercepted.</string>
+    <string name="default_home_heading">Default Home app</string>
+    <string name="choose_default_home">Choose default Home app</string>
+    <string name="switch_back_explanation">To switch back to your previous launcher, tap “Choose default Home app” above (or open Android Settings → Apps → Default apps → Home app) and select your previous launcher.</string>
+    <string name="profiles_note">Only apps in the main personal profile are listed in this version.</string>
+    <string name="unable_open_home_settings">Open Android Settings → Apps → Default apps → Home app to change your launcher.</string>
+
+    <string name="updates_heading">App updates</string>
+    <string name="updates_current_version">Current version: %1$s</string>
+    <string name="updates_check_button">Check for updates</string>
+    <string name="updates_download_button">Download &amp; install %1$s</string>
+    <string name="updates_install_button">Install downloaded update</string>
+    <string name="updates_checking">Checking GitHub releases…</string>
+    <string name="updates_up_to_date">You are on the latest version.</string>
+    <string name="updates_available">Update available: %1$s</string>
+    <string name="updates_downloading">Downloading %1$s…</string>
+    <string name="updates_allow_install">Allow PlainHome to install updates in Android Settings, then tap Install downloaded update.</string>
+    <string name="updates_error_network">Could not reach GitHub. Check your internet connection and confirm the repository is public.</string>
+    <string name="updates_error_parse">No installable APK release was found on GitHub yet.</string>
+    <string name="updates_error_download">Failed to download the update APK.</string>
+    <string name="updates_error_install">Unable to open Android’s package installer on this device.</string>
+</resources>

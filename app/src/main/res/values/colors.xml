@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#FFFFFF</color>
+    <color name="bg_pressed">#EFEFEF</color>
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#555555</color>
+    <color name="text_disabled">#9E9E9E</color>
+    <color name="border_subtle">#D0D0D0</color>
+    <color name="border_strong">#111111</color>
+    <color name="button_primary_bg">#111111</color>
+    <color name="button_primary_text">#FFFFFF</color>
+    <color name="button_disabled_bg">#E6E6E6</color>
+</resources>
